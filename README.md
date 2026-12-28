@@ -1,6 +1,5 @@
 # Mechanical-0x737473 (STS-Public-Materials ©)
 A human-written trading framework detailing market microstructure, backtesting, liquidity dynamics, and mechanical strategy design.
-Founded by the Sentient Trading Society.
 
 ### How to Use the Repo With an AI:
 #### Open an AI Chatbot (e.g., ChatGPT) in Thinking Mode and Paste the Following:
