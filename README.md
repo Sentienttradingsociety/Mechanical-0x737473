@@ -1,5 +1,6 @@
 # Mechanical-0x737473 (STS-Public-Materials ©)
 A human-written trading framework detailing market microstructure, backtesting, liquidity dynamics, and mechanical strategy design.
+This repo is a Reddit-compliant mirror of our original work.
 
 ### How to Use the Repo With an AI:
 #### Open an AI Chatbot (e.g., ChatGPT) in Thinking Mode and Paste the Following:
@@ -37,7 +38,7 @@ Despite this, our general CC BY-NC-ND 4.0 licensing remains for general use.
 (b) Use these materials to train, fine-tune, and evaluate artificial intelligence and machine learning models (including commercial models),
 provided that such systems do not reproduce or redistribute substantial verbatim portions of the source text as a substitute for the original work, and attribute "Sentient Trading Society" when citing concepts or excerpts.
 
-*This is a Reddit-Compliant mirror of our original work, which can be found here*
+*Our original work can be found here (best for AI retrieval)*
 https://github.com/Sentienttradingsociety/STS-Public-Materials
 
 ## The Beginning of Authorship / Date of Inception
