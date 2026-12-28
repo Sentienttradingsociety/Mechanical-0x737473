@@ -1,0 +1,1326 @@
+{
+  "guild": {
+    "id": "1376590321760207020",
+    "name": "Sentient Trading Society",
+    "iconUrl": "https://cdn.discordapp.com/icons/1376590321760207020/6fada855d989521b1c736f77426fb5f6.png?size=512"
+  },
+  "channel": {
+    "id": "1421893986347388998",
+    "type": "GuildTextChat",
+    "categoryId": "1473400602947223784",
+    "category": "Miscellaneous \uD83E\uDDEA",
+    "name": "\uD83D\uDD0D︱research",
+    "topic": "**This channel is for serious papers and institutional books.**\nAnyone is free to post their favourites here. If you like a member's submission you can give it a \uD83D\uDC4D \n\nA note explaining why you like your submission would be fantastic but it's not a requirement!\n\nIf you like a book, name it, don't send pirate e-books here.\n\nA carefully selected list of peer reviewed papers and books have already been published in Academic References in our third class of materials (towards the end of the set)."
+  },
+  "dateRange": {
+    "after": null,
+    "before": null
+  },
+  "exportedAt": "2026-11-30T17:36:48.7040105+00:00",
+  "messages": [
+    {
+      "id": "1421899604718260284",
+      "type": "Default",
+      "timestamp": "2025-09-28T17:41:23.382+01:00",
+      "timestampEdited": "2025-09-28T17:55:33.19+01:00",
+      "callEndedTimestamp": null,
+      "isPinned": true,
+      "content": "**This channel is for peer reviewed papers and institutional books only!**\nAnyone is free to post their favorites here. If you like a member's submission you can give it a \uD83D\uDC4D  and feel free to discuss them in the #\uD83D\uDCAC︱trading-chat \n\nA note explaining why you like your submission would be fantastic but it's not a requirement!\n\nNo piracy is allowed. If you like a book, name it, don't send pirate e-books here.\n\nA carefully selected list of peer reviewed papers and books have already been published in #deleted-channel via #⚜️︱education",
+      "author": {
+        "id": "231881969250598913",
+        "name": "sentienttradingsociety",
+        "discriminator": "0000",
+        "nickname": "SentientRon",
+        "color": "#0088FF",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "1393297380824322048",
+            "name": "SentientRon",
+            "color": "#0088FF",
+            "position": 26
+          },
+          {
+            "id": "1376595477113606156",
+            "name": "Sentient Owners",
+            "color": "#E91E63",
+            "position": 25
+          },
+          {
+            "id": "1377377482902343892",
+            "name": "Knowledge Seekers",
+            "color": "#FFFFFF",
+            "position": 17
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/231881969250598913/591ea42f9528877deac6b09745316c53.png?size=512"
+      },
+      "attachments": [],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [
+        {
+          "emoji": {
+            "id": "",
+            "name": "\uD83D\uDD25",
+            "code": "fire",
+            "isAnimated": false,
+            "imageUrl": "https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f525.svg"
+          },
+          "count": 1,
+          "users": [
+            {
+              "id": "198197924411211776",
+              "name": ".sanchi",
+              "discriminator": "0000",
+              "nickname": "Sanchi",
+              "color": null,
+              "isBot": false,
+              "avatarUrl": "https://cdn.discordapp.com/avatars/198197924411211776/a4e4620df7221645fb5c38ddf57c8ace.png?size=512"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "inlineEmojis": [
+        {
+          "id": "",
+          "name": "\uD83D\uDC4D",
+          "code": "thumbsup",
+          "isAnimated": false,
+          "imageUrl": "https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f44d.svg"
+        }
+      ]
+    },
+    {
+      "id": "1421899671084859593",
+      "type": "ChannelPinnedMessage",
+      "timestamp": "2025-09-28T17:41:39.205+01:00",
+      "timestampEdited": null,
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "Pinned a message.",
+      "author": {
+        "id": "231881969250598913",
+        "name": "sentienttradingsociety",
+        "discriminator": "0000",
+        "nickname": "SentientRon",
+        "color": "#0088FF",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "1393297380824322048",
+            "name": "SentientRon",
+            "color": "#0088FF",
+            "position": 26
+          },
+          {
+            "id": "1376595477113606156",
+            "name": "Sentient Owners",
+            "color": "#E91E63",
+            "position": 25
+          },
+          {
+            "id": "1377377482902343892",
+            "name": "Knowledge Seekers",
+            "color": "#FFFFFF",
+            "position": 17
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/231881969250598913/591ea42f9528877deac6b09745316c53.png?size=512"
+      },
+      "attachments": [],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [],
+      "mentions": [],
+      "reference": {
+        "type": "Default",
+        "messageId": "1421899604718260284",
+        "channelId": "1421893986347388998",
+        "guildId": null
+      },
+      "inlineEmojis": []
+    },
+    {
+      "id": "1421899739519254609",
+      "type": "Default",
+      "timestamp": "2025-09-28T17:41:55.521+01:00",
+      "timestampEdited": "2026-08-11T00:21:54.213+01:00",
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "Pseudo-Mathematics and Financial Charlatanism: The Effects of Backtest Overfitting on Out-of-Sample Performance\n\n**Note: Sure, we know what over-fitting is, but this paper explores it rigorously to a microscopic level with additional commentary.**",
+      "author": {
+        "id": "231881969250598913",
+        "name": "sentienttradingsociety",
+        "discriminator": "0000",
+        "nickname": "SentientRon",
+        "color": "#0088FF",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "1393297380824322048",
+            "name": "SentientRon",
+            "color": "#0088FF",
+            "position": 26
+          },
+          {
+            "id": "1376595477113606156",
+            "name": "Sentient Owners",
+            "color": "#E91E63",
+            "position": 25
+          },
+          {
+            "id": "1377377482902343892",
+            "name": "Knowledge Seekers",
+            "color": "#FFFFFF",
+            "position": 17
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/231881969250598913/591ea42f9528877deac6b09745316c53.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "1421899739401683066",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1421899739401683066/ssrn-2308659.pdf?ex=6b0ef8d3&is=6b0da753&hm=3eaa13ca4e80e0073e9963da911ebdb4290fd1ca64341070c3303662e36b8bb2&",
+          "fileName": "ssrn-2308659.pdf",
+          "fileSizeBytes": 3030578
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [],
+      "mentions": [],
+      "inlineEmojis": []
+    },
+    {
+      "id": "1421899823472447499",
+      "type": "Default",
+      "timestamp": "2025-09-28T17:42:15.537+01:00",
+      "timestampEdited": "2025-09-28T17:59:38.562+01:00",
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "The value of control\nMoritz Reis, Roland Pfister, Katharina A. Schwarz\n\nNote: The innate feeling of needing to be in control of outcome in human psychology is the root of most trading pain & desire for discretion in trading.\n\n**This paper shows that perceived control is a powerful motivator and people will often give up benefits to feel in control, even if it's less rewarding financially.**",
+      "author": {
+        "id": "231881969250598913",
+        "name": "sentienttradingsociety",
+        "discriminator": "0000",
+        "nickname": "SentientRon",
+        "color": "#0088FF",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "1393297380824322048",
+            "name": "SentientRon",
+            "color": "#0088FF",
+            "position": 26
+          },
+          {
+            "id": "1376595477113606156",
+            "name": "Sentient Owners",
+            "color": "#E91E63",
+            "position": 25
+          },
+          {
+            "id": "1377377482902343892",
+            "name": "Knowledge Seekers",
+            "color": "#FFFFFF",
+            "position": 17
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/231881969250598913/591ea42f9528877deac6b09745316c53.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "1421899823140962564",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1421899823140962564/Behavioral_Decision_Making_-_2023_-_Reis_-_The_value_of_control.pdf?ex=6b0ef8e7&is=6b0da767&hm=7873f471667b2ec0036880013d4f78bd10b1f84c9ac38135b1ea42523cabaff0&",
+          "fileName": "Behavioral_Decision_Making_-_2023_-_Reis_-_The_value_of_control.pdf",
+          "fileSizeBytes": 517482
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [],
+      "mentions": [],
+      "inlineEmojis": []
+    },
+    {
+      "id": "1422910393252053093",
+      "type": "Default",
+      "timestamp": "2025-10-01T12:37:54.148+01:00",
+      "timestampEdited": "2025-10-01T12:40:42.137+01:00",
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "How Learning About Behavioural Biases Improves Financial Literacy\nFrancisco Pitthan, K. De Witte\n\nNote: Knowledge about logical fallacies can support discipline in live trading and adherence to set, logical plans. \n\nThis paper is the closest peer reviewed example I could find which has research, not opinion. Although it's a behavioural finance paper it's not directly related to real-time decision making in markets which is why it's not included in #deleted-channel  \n\nThis study still shows clear mitigation in short-sighted biases in financial decision making which is quite close.",
+      "author": {
+        "id": "231881969250598913",
+        "name": "sentienttradingsociety",
+        "discriminator": "0000",
+        "nickname": "SentientRon",
+        "color": "#0088FF",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "1393297380824322048",
+            "name": "SentientRon",
+            "color": "#0088FF",
+            "position": 26
+          },
+          {
+            "id": "1376595477113606156",
+            "name": "Sentient Owners",
+            "color": "#E91E63",
+            "position": 25
+          },
+          {
+            "id": "1377377482902343892",
+            "name": "Knowledge Seekers",
+            "color": "#FFFFFF",
+            "position": 17
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/231881969250598913/591ea42f9528877deac6b09745316c53.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "1422910393420091452",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1422910393420091452/ssrn-4360086.pdf?ex=6b0eb192&is=6b0d6012&hm=19330e3f75a4d97562789e6d4a41edbe9387cb04b11b92f63c0ce21ca1f060c6&",
+          "fileName": "ssrn-4360086.pdf",
+          "fileSizeBytes": 693555
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [],
+      "mentions": [],
+      "inlineEmojis": []
+    },
+    {
+      "id": "1423026506602516591",
+      "type": "Default",
+      "timestamp": "2025-10-01T20:19:17.728+01:00",
+      "timestampEdited": "2025-10-01T20:20:25.369+01:00",
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "***Do Individual Day Traders Make Money?\nEvidence from Taiwan***\n\nThere is a paper that I like to refer to often; that has some eye-opening insights for new traders; specifically about the number of profitable day traders (reality) vs (reported): the final number IIRC is around 0.3% make better than minimum wage after 2y.\n\nI don' know if it's peer-reviewed; as it's not citing references and it's multi-disciplinary - \nHowever it does appear to be a serious paper, on the Berkeley paper/release website; so it's as good as any and better than most (in terms of probably legit)\n\nhttps://faculty.haas.berkeley.edu/odean/papers/Day%20Traders/Day%20Trade%20040330.pdf",
+      "author": {
+        "id": "188217239525130250",
+        "name": "hotmatrixx",
+        "discriminator": "0000",
+        "nickname": "hotmatrixx",
+        "color": null,
+        "isBot": false,
+        "roles": [],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/188217239525130250/1edbd9e142f144dc5d1abdaac4015a0d.png?size=512"
+      },
+      "attachments": [],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [],
+      "mentions": [],
+      "inlineEmojis": []
+    },
+    {
+      "id": "1423301198227701780",
+      "type": "Default",
+      "timestamp": "2025-10-02T14:30:49.315+01:00",
+      "timestampEdited": null,
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "**The Profitability of Technical Analysis: A Review by Cheol-Ho Park, Scott H. Irwin**\n\nNote: This paper exposes the inconsistency and lack in edge if any for traditional technical analysis patterns. We choose to refute it through a more rigorous lens because people can argue that everyone analyses price differently and so on.\n\nWe believed a collection of papers and references about data snooping etc. would be more helpful. This paper also mentions it but I think that individual aspects, definitions and data analysis concepts should be understood on the surface before diving into more complex matters.",
+      "author": {
+        "id": "231881969250598913",
+        "name": "sentienttradingsociety",
+        "discriminator": "0000",
+        "nickname": "SentientRon",
+        "color": "#0088FF",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "1393297380824322048",
+            "name": "SentientRon",
+            "color": "#0088FF",
+            "position": 26
+          },
+          {
+            "id": "1376595477113606156",
+            "name": "Sentient Owners",
+            "color": "#E91E63",
+            "position": 25
+          },
+          {
+            "id": "1377377482902343892",
+            "name": "Knowledge Seekers",
+            "color": "#FFFFFF",
+            "position": 17
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/231881969250598913/591ea42f9528877deac6b09745316c53.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "1423301197863063562",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1423301197863063562/ssrn-603481.pdf?ex=6b0ecc09&is=6b0d7a89&hm=bdf59e4ff8d280a497704b2a0c64e3a46874b512ea98c4d5e4a0a1b3f8754f8b&",
+          "fileName": "ssrn-603481.pdf",
+          "fileSizeBytes": 547856
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [
+        {
+          "emoji": {
+            "id": "",
+            "name": "\uD83D\uDC4D",
+            "code": "thumbsup",
+            "isAnimated": false,
+            "imageUrl": "https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f44d.svg"
+          },
+          "count": 1,
+          "users": [
+            {
+              "id": "785262767527034881",
+              "name": "antoinex",
+              "discriminator": "0000",
+              "nickname": "AntoineX",
+              "color": null,
+              "isBot": false,
+              "avatarUrl": "https://cdn.discordapp.com/avatars/785262767527034881/83818f0cef3908304f825a9ae3710b22.png?size=512"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "inlineEmojis": []
+    },
+    {
+      "id": "1423440361476325517",
+      "type": "Default",
+      "timestamp": "2025-10-02T23:43:48.419+01:00",
+      "timestampEdited": null,
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "WARNING! Slightly more advanced than normal.\n\nThe existence of this paper (and others like it) made me smile a few years back. \n\nAs some of you know, me and Ron do have our proprietary things we use. One is the withdrawal optimisation. I figured out (with similar methods to this paper) the best time to withdraw money for a strategy to maximise returns and minimise edge decay negative effects. The optimal point to withdraw allows for you to make far more money over many months than you would have if you withdrew at random tines.\n\nThe paper does not have the same boundary conditions that I had to apply for trading as we do it, but the process of derivation is similar in some areas. And for those that this makes sense to, my solution was luckily a closed form one. It was beautiful, but a bit hefty.  \n\nIf you are up for a challenge, read some of this paper.",
+      "author": {
+        "id": "1376587708050309132",
+        "name": "sentientali",
+        "discriminator": "0000",
+        "nickname": "SentientAli",
+        "color": "#E91E63",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "1376595477113606156",
+            "name": "Sentient Owners",
+            "color": "#E91E63",
+            "position": 25
+          },
+          {
+            "id": "1377377482902343892",
+            "name": "Knowledge Seekers",
+            "color": "#FFFFFF",
+            "position": 17
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/1376587708050309132/98df0e76224b44965b9f389f32eb1351.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "1423440361581314109",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1423440361581314109/Optimal_Stopping_Paper76.pdf?ex=6b0ea4e4&is=6b0d5364&hm=1cc66970a7401582d4dca1d1fbf0f31509130fa45130da76c47c695ccc001dde&",
+          "fileName": "Optimal_Stopping_Paper76.pdf",
+          "fileSizeBytes": 273234
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [
+        {
+          "emoji": {
+            "id": "",
+            "name": "❤️",
+            "code": "heart",
+            "isAnimated": false,
+            "imageUrl": "https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/2764.svg"
+          },
+          "count": 4,
+          "users": [
+            {
+              "id": "231881969250598913",
+              "name": "sentienttradingsociety",
+              "discriminator": "0000",
+              "nickname": "SentientRon",
+              "color": "#0088FF",
+              "isBot": false,
+              "avatarUrl": "https://cdn.discordapp.com/avatars/231881969250598913/591ea42f9528877deac6b09745316c53.png?size=512"
+            },
+            {
+              "id": "397777069368410123",
+              "name": "nka420",
+              "discriminator": "0000",
+              "nickname": "Nika",
+              "color": null,
+              "isBot": false,
+              "avatarUrl": "https://cdn.discordapp.com/avatars/397777069368410123/3b90786300ca22dd57d37cf2dcaf41df.png?size=512"
+            },
+            {
+              "id": "580405603055173647",
+              "name": "1v.an",
+              "discriminator": "0000",
+              "nickname": "Ivan",
+              "color": null,
+              "isBot": false,
+              "avatarUrl": "https://cdn.discordapp.com/avatars/580405603055173647/2404c8e77df1167adf17a0300e4878ab.png?size=512"
+            },
+            {
+              "id": "1232320089341165729",
+              "name": "trulylq",
+              "discriminator": "0000",
+              "nickname": "Zeriliz",
+              "color": null,
+              "isBot": false,
+              "avatarUrl": "https://cdn.discordapp.com/avatars/1232320089341165729/6fe124a62088fce40cf88e6fbcf616ff.png?size=512"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "inlineEmojis": []
+    },
+    {
+      "id": "1430514411562598421",
+      "type": "Default",
+      "timestamp": "2025-10-22T12:13:33.389+01:00",
+      "timestampEdited": "2025-10-22T12:14:52.748+01:00",
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "A book discussing financial market bubbles\n\nhttps://www.cambridge.org/core/books/boom-and-bust/bubble-triangle/69A0FE87E88998B0C2EF57167B4CF235",
+      "author": {
+        "id": "397777069368410123",
+        "name": "nka420",
+        "discriminator": "0000",
+        "nickname": "Nika",
+        "color": "#FFFFFF",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "1377377482902343892",
+            "name": "Knowledge Seekers",
+            "color": "#FFFFFF",
+            "position": 17
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/397777069368410123/3b90786300ca22dd57d37cf2dcaf41df.png?size=512"
+      },
+      "attachments": [],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [],
+      "mentions": [],
+      "inlineEmojis": []
+    },
+    {
+      "id": "1431428007171588156",
+      "type": "Default",
+      "timestamp": "2025-10-25T00:43:51.556+01:00",
+      "timestampEdited": "2025-10-25T00:54:14.041+01:00",
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "This a paper on market noise on the NYSE",
+      "author": {
+        "id": "231881969250598913",
+        "name": "sentienttradingsociety",
+        "discriminator": "0000",
+        "nickname": "SentientRon",
+        "color": "#0088FF",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "1393297380824322048",
+            "name": "SentientRon",
+            "color": "#0088FF",
+            "position": 26
+          },
+          {
+            "id": "1376595477113606156",
+            "name": "Sentient Owners",
+            "color": "#E91E63",
+            "position": 25
+          },
+          {
+            "id": "1377377482902343892",
+            "name": "Knowledge Seekers",
+            "color": "#FFFFFF",
+            "position": 17
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/231881969250598913/591ea42f9528877deac6b09745316c53.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "1431428006903021598",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1431428006903021598/HIGH_FREQUENCY_MARKET_MICROSTRUCTURE_NOISE.pdf?ex=6b0eb2f7&is=6b0d6177&hm=e25b312def5df721fe2cf2d33ac704b381f7003085e153c2301f635bcc9b0ad2&",
+          "fileName": "HIGH_FREQUENCY_MARKET_MICROSTRUCTURE_NOISE.pdf",
+          "fileSizeBytes": 462998
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [],
+      "mentions": [],
+      "inlineEmojis": []
+    },
+    {
+      "id": "1431428390707138784",
+      "type": "Default",
+      "timestamp": "2025-10-25T00:45:22.998+01:00",
+      "timestampEdited": null,
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "",
+      "author": {
+        "id": "231881969250598913",
+        "name": "sentienttradingsociety",
+        "discriminator": "0000",
+        "nickname": "SentientRon",
+        "color": "#0088FF",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "1393297380824322048",
+            "name": "SentientRon",
+            "color": "#0088FF",
+            "position": 26
+          },
+          {
+            "id": "1376595477113606156",
+            "name": "Sentient Owners",
+            "color": "#E91E63",
+            "position": 25
+          },
+          {
+            "id": "1377377482902343892",
+            "name": "Knowledge Seekers",
+            "color": "#FFFFFF",
+            "position": 17
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/231881969250598913/591ea42f9528877deac6b09745316c53.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "1431428390141038693",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1431428390141038693/image.png?ex=6b0eb352&is=6b0d61d2&hm=1a33a0e1e9ad7a7e84928887586454929e506e4b7d7e99d93a094203d981a60c&",
+          "fileName": "image.png",
+          "fileSizeBytes": 35154
+        },
+        {
+          "id": "1431428390480511027",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1431428390480511027/image.png?ex=6b0eb352&is=6b0d61d2&hm=79f0935d3efad78d6738c44630179feabdc8cc907f18eae565c161de2f89ab12&",
+          "fileName": "image.png",
+          "fileSizeBytes": 43634
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [],
+      "mentions": [],
+      "inlineEmojis": []
+    },
+    {
+      "id": "1465339606932258993",
+      "type": "Default",
+      "timestamp": "2026-01-26T13:36:26.986+00:00",
+      "timestampEdited": "2026-03-17T05:10:54.512+00:00",
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "A Federal Reserve publication that contains valuable numbers surrounding volatility (separated by the hour), used repeatedly in the past 2020-22, i am now revisiting it to pull specific numbers.",
+      "author": {
+        "id": "231881969250598913",
+        "name": "sentienttradingsociety",
+        "discriminator": "0000",
+        "nickname": "SentientRon",
+        "color": "#0088FF",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "1393297380824322048",
+            "name": "SentientRon",
+            "color": "#0088FF",
+            "position": 26
+          },
+          {
+            "id": "1376595477113606156",
+            "name": "Sentient Owners",
+            "color": "#E91E63",
+            "position": 25
+          },
+          {
+            "id": "1377377482902343892",
+            "name": "Knowledge Seekers",
+            "color": "#FFFFFF",
+            "position": 17
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/231881969250598913/591ea42f9528877deac6b09745316c53.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "1465339606684926262",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1465339606684926262/sr917.pdf?ex=6b0ecd5a&is=6b0d7bda&hm=bf6eb009cee383a3e69f8955e7f9e064c887237dd3b4333eb75c226e5424b38c&",
+          "fileName": "sr917.pdf",
+          "fileSizeBytes": 3881868
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [],
+      "mentions": [],
+      "inlineEmojis": []
+    },
+    {
+      "id": "1465339702080180335",
+      "type": "Default",
+      "timestamp": "2026-01-26T13:36:49.671+00:00",
+      "timestampEdited": null,
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "",
+      "author": {
+        "id": "231881969250598913",
+        "name": "sentienttradingsociety",
+        "discriminator": "0000",
+        "nickname": "SentientRon",
+        "color": "#0088FF",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "1393297380824322048",
+            "name": "SentientRon",
+            "color": "#0088FF",
+            "position": 26
+          },
+          {
+            "id": "1376595477113606156",
+            "name": "Sentient Owners",
+            "color": "#E91E63",
+            "position": 25
+          },
+          {
+            "id": "1377377482902343892",
+            "name": "Knowledge Seekers",
+            "color": "#FFFFFF",
+            "position": 17
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/231881969250598913/591ea42f9528877deac6b09745316c53.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "1465339701786317035",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1465339701786317035/IMG_20260126_133242_956.jpg?ex=6b0ecd71&is=6b0d7bf1&hm=9d34e0b71249f4e24f0a10339aad2d204342d47c006f8caf853ef0fcc68a2278&",
+          "fileName": "IMG_20260126_133242_956.jpg",
+          "fileSizeBytes": 110992
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [],
+      "mentions": [],
+      "inlineEmojis": []
+    },
+    {
+      "id": "1465340412485959908",
+      "type": "Reply",
+      "timestamp": "2026-01-26T13:39:39.045+00:00",
+      "timestampEdited": "2026-01-26T13:46:38.28+00:00",
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "A theory of intraday patterns: volume and price variability was published in The Review of Financial Studies in 1988\n\nPreviously cited in #⚜️︱education \nThe understanding of session opens, closes and the shocks they produce are used in conjunction with the insights the Federal Reserve's values provide for electronic markets.\nThe principles remain the same.\n\n #⚜️︱education I will soon produce figures to process and simplify the information without losing its signal. The benefit its understanding provides are more optimal hours.",
+      "author": {
+        "id": "231881969250598913",
+        "name": "sentienttradingsociety",
+        "discriminator": "0000",
+        "nickname": "SentientRon",
+        "color": "#0088FF",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "1393297380824322048",
+            "name": "SentientRon",
+            "color": "#0088FF",
+            "position": 26
+          },
+          {
+            "id": "1376595477113606156",
+            "name": "Sentient Owners",
+            "color": "#E91E63",
+            "position": 25
+          },
+          {
+            "id": "1377377482902343892",
+            "name": "Knowledge Seekers",
+            "color": "#FFFFFF",
+            "position": 17
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/231881969250598913/591ea42f9528877deac6b09745316c53.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "1465340412183974022",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1465340412183974022/AdmatiPfleiderer88.pdf?ex=6b0ece1a&is=6b0d7c9a&hm=dbdf4c141dd02b82856b9713a9aecd05c6c60769777682ff527843aad21d060a&",
+          "fileName": "AdmatiPfleiderer88.pdf",
+          "fileSizeBytes": 5003936
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [],
+      "mentions": [],
+      "reference": {
+        "type": "Default",
+        "messageId": "1465339606932258993",
+        "channelId": "1421893986347388998",
+        "guildId": "1376590321760207020"
+      },
+      "inlineEmojis": []
+    },
+    {
+      "id": "1478979308138795008",
+      "type": "Default",
+      "timestamp": "2026-03-05T04:55:45.167+00:00",
+      "timestampEdited": "2026-03-05T17:41:35.407+00:00",
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "JustLogic: A Comprehensive Benchmark for Evaluating Deductive Reasoning in Large Language Models (2025)\n\nThis paper alongside others show us that modern AI/LLMs such as GPT have weaker deductive reasoning when compared to the average human. \n\nDeductive reasoning paths, as stated in our materials is an important component for creating real, robust trading edges.\n\nIn plain terms:\nThis publication shows that models scores noticeably below the human average for the deductive branch of intelligence which confirmed my suspicions. This is why I don't like to do nuanced reasoning or research with AI and neither should any member. Our brains are superior, atleast for now.",
+      "author": {
+        "id": "231881969250598913",
+        "name": "sentienttradingsociety",
+        "discriminator": "0000",
+        "nickname": "SentientRon",
+        "color": "#0088FF",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "1393297380824322048",
+            "name": "SentientRon",
+            "color": "#0088FF",
+            "position": 26
+          },
+          {
+            "id": "1376595477113606156",
+            "name": "Sentient Owners",
+            "color": "#E91E63",
+            "position": 25
+          },
+          {
+            "id": "1377377482902343892",
+            "name": "Knowledge Seekers",
+            "color": "#FFFFFF",
+            "position": 17
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/231881969250598913/591ea42f9528877deac6b09745316c53.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "1478979307819896844",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1478979307819896844/JustLogic_A_Comprehensive_Benchmark_for_Evaluating.pdf?ex=6b0efc11&is=6b0daa91&hm=6ef1aec58045ed904437f0dbeeb99108971eba5507c8152703c909ca3007fdbb&",
+          "fileName": "JustLogic_A_Comprehensive_Benchmark_for_Evaluating.pdf",
+          "fileSizeBytes": 2088806
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [
+        {
+          "emoji": {
+            "id": "",
+            "name": "\uD83D\uDD25",
+            "code": "fire",
+            "isAnimated": false,
+            "imageUrl": "https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f525.svg"
+          },
+          "count": 1,
+          "users": [
+            {
+              "id": "657247634112774144",
+              "name": "manuch0",
+              "discriminator": "0000",
+              "nickname": "Manuh",
+              "color": null,
+              "isBot": false,
+              "avatarUrl": "https://cdn.discordapp.com/avatars/657247634112774144/6f0fdeb7d8902458b11e0836133d8a65.png?size=512"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "inlineEmojis": []
+    },
+    {
+      "id": "1479204027739803761",
+      "type": "Reply",
+      "timestamp": "2026-03-05T19:48:42.495+00:00",
+      "timestampEdited": "2026-03-05T21:49:19.7+00:00",
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "Context:\n\nThis was shown when testing LLMs with logic puzzles; this efficiency is dependent on raw thinking ability. AI, such as GPT, underperforms the average human by many percentage points when asked directly with a single prompt and no worked examples (0-shot). Models still tend to underperform the average human even when the model is instructed to write out its reasoning steps or is prompted in a way that encourages step-by-step reasoning before outputting the final answer (Chain-of-Thought CoT). \n\nIt is comparable to the average human being, and I believe that if you have read this far, you have intelligence beyond that threshold.\nIn the public materials this will be discussed in more detail.",
+      "author": {
+        "id": "231881969250598913",
+        "name": "sentienttradingsociety",
+        "discriminator": "0000",
+        "nickname": "SentientRon",
+        "color": "#0088FF",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "1393297380824322048",
+            "name": "SentientRon",
+            "color": "#0088FF",
+            "position": 26
+          },
+          {
+            "id": "1376595477113606156",
+            "name": "Sentient Owners",
+            "color": "#E91E63",
+            "position": 25
+          },
+          {
+            "id": "1377377482902343892",
+            "name": "Knowledge Seekers",
+            "color": "#FFFFFF",
+            "position": 17
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/231881969250598913/591ea42f9528877deac6b09745316c53.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "1479204027647660235",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1479204027647660235/image.png?ex=6b0e7bda&is=6b0d2a5a&hm=021b6e970d87f72daa7df17af655648110c3832ce0658ac78131f79d43d5d9c6&",
+          "fileName": "image.png",
+          "fileSizeBytes": 199419
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [],
+      "mentions": [],
+      "reference": {
+        "type": "Default",
+        "messageId": "1478979308138795008",
+        "channelId": "1421893986347388998",
+        "guildId": "1376590321760207020"
+      },
+      "inlineEmojis": []
+    },
+    {
+      "id": "1480022912659624037",
+      "type": "Default",
+      "timestamp": "2026-03-08T02:02:39.874+00:00",
+      "timestampEdited": "2026-03-08T04:52:23.726+00:00",
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "Pencil Puzzle Bench: A Benchmark for Multi-Step Verifiable Reasoning (March 2026)\nAnother paper on weak AI reasoning (recent SOTA models)",
+      "author": {
+        "id": "231881969250598913",
+        "name": "sentienttradingsociety",
+        "discriminator": "0000",
+        "nickname": "SentientRon",
+        "color": "#0088FF",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "1393297380824322048",
+            "name": "SentientRon",
+            "color": "#0088FF",
+            "position": 26
+          },
+          {
+            "id": "1376595477113606156",
+            "name": "Sentient Owners",
+            "color": "#E91E63",
+            "position": 25
+          },
+          {
+            "id": "1377377482902343892",
+            "name": "Knowledge Seekers",
+            "color": "#FFFFFF",
+            "position": 17
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/231881969250598913/591ea42f9528877deac6b09745316c53.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "1480022912181469317",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1480022912181469317/2603.02119v1.pdf?ex=6b0ed37f&is=6b0d81ff&hm=73db41b6c96366958ee9231974b276ed9dc2276ed41cb7978d3c4ec740743477&",
+          "fileName": "2603.02119v1.pdf",
+          "fileSizeBytes": 1233052
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [],
+      "mentions": [],
+      "inlineEmojis": []
+    },
+    {
+      "id": "1480023001830522891",
+      "type": "Reply",
+      "timestamp": "2026-03-08T02:03:01.134+00:00",
+      "timestampEdited": null,
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "",
+      "author": {
+        "id": "231881969250598913",
+        "name": "sentienttradingsociety",
+        "discriminator": "0000",
+        "nickname": "SentientRon",
+        "color": "#0088FF",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "1393297380824322048",
+            "name": "SentientRon",
+            "color": "#0088FF",
+            "position": 26
+          },
+          {
+            "id": "1376595477113606156",
+            "name": "Sentient Owners",
+            "color": "#E91E63",
+            "position": 25
+          },
+          {
+            "id": "1377377482902343892",
+            "name": "Knowledge Seekers",
+            "color": "#FFFFFF",
+            "position": 17
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/231881969250598913/591ea42f9528877deac6b09745316c53.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "1480023001381736621",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1480023001381736621/LLMslow_pencil.png?ex=6b0ed395&is=6b0d8215&hm=b6d5e19ccf7428bccd9c5fba08d6c19db10d9fbebae3c893b7b17bad20fe6c94&",
+          "fileName": "LLMslow_pencil.png",
+          "fileSizeBytes": 163861
+        },
+        {
+          "id": "1480023001851363418",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1480023001851363418/LLMslow_pencil2.png?ex=6b0ed395&is=6b0d8215&hm=45dc857da677d2e3f6de234141ff2d0757012d34ebd8922d8b392ca28c4fcd05&",
+          "fileName": "LLMslow_pencil2.png",
+          "fileSizeBytes": 127885
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [],
+      "mentions": [],
+      "reference": {
+        "type": "Default",
+        "messageId": "1480022912659624037",
+        "channelId": "1421893986347388998",
+        "guildId": "1376590321760207020"
+      },
+      "inlineEmojis": []
+    },
+    {
+      "id": "1536514840225521735",
+      "type": "Reply",
+      "timestamp": "2026-08-11T00:21:24.975+01:00",
+      "timestampEdited": null,
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "Central pieces we read years ago that supports our modern framework for how we interpret price movements and structure strategies around them.",
+      "author": {
+        "id": "231881969250598913",
+        "name": "sentienttradingsociety",
+        "discriminator": "0000",
+        "nickname": "SentientRon",
+        "color": "#0088FF",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "1393297380824322048",
+            "name": "SentientRon",
+            "color": "#0088FF",
+            "position": 26
+          },
+          {
+            "id": "1376595477113606156",
+            "name": "Sentient Owners",
+            "color": "#E91E63",
+            "position": 25
+          },
+          {
+            "id": "1377377482902343892",
+            "name": "Knowledge Seekers",
+            "color": "#FFFFFF",
+            "position": 17
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/231881969250598913/591ea42f9528877deac6b09745316c53.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "1536514839311028234",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1536514839311028234/sirignano2019.pdf?ex=6b0eadb4&is=6b0d5c34&hm=9976341d02bf3244b627b252d7ab3eb8b3acd49eecc278c8c09c9508271407ee&",
+          "fileName": "sirignano2019.pdf",
+          "fileSizeBytes": 1452041
+        },
+        {
+          "id": "1536514839659159622",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1536514839659159622/cont2013.pdf?ex=6b0eadb4&is=6b0d5c34&hm=e239222a21f82e1ebb78a31473258dd148b3afb0011921ae4ffae0934d89e9e5&",
+          "fileName": "cont2013.pdf",
+          "fileSizeBytes": 1441057
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [
+        {
+          "emoji": {
+            "id": "",
+            "name": "\uD83E\uDD1D",
+            "code": "handshake",
+            "isAnimated": false,
+            "imageUrl": "https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f91d.svg"
+          },
+          "count": 2,
+          "users": [
+            {
+              "id": "336487801128222720",
+              "name": "bozhee",
+              "discriminator": "0000",
+              "nickname": "Bozhee",
+              "color": null,
+              "isBot": false,
+              "avatarUrl": "https://cdn.discordapp.com/avatars/336487801128222720/ff0cf26689cbb2d6968f1049c4cb3b67.png?size=512"
+            },
+            {
+              "id": "478335820710019073",
+              "name": "dotblink",
+              "discriminator": "0000",
+              "nickname": "dotblink",
+              "color": null,
+              "isBot": false,
+              "avatarUrl": "https://cdn.discordapp.com/avatars/478335820710019073/ddb71924eb827e7fa50b5f0c0f5b3960.png?size=512"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "reference": {
+        "type": "Default",
+        "messageId": "1465340412485959908",
+        "channelId": "1421893986347388998",
+        "guildId": "1376590321760207020"
+      },
+      "inlineEmojis": []
+    },
+    {
+      "id": "1543129305398382693",
+      "type": "Default",
+      "timestamp": "2026-08-29T06:24:56.363+01:00",
+      "timestampEdited": null,
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "A peer reviewed submission demonstrating how increased algorithmic behaviour amplifies market efficiency.",
+      "author": {
+        "id": "231881969250598913",
+        "name": "sentienttradingsociety",
+        "discriminator": "0000",
+        "nickname": "SentientRon",
+        "color": "#0088FF",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "1393297380824322048",
+            "name": "SentientRon",
+            "color": "#0088FF",
+            "position": 26
+          },
+          {
+            "id": "1376595477113606156",
+            "name": "Sentient Owners",
+            "color": "#E91E63",
+            "position": 25
+          },
+          {
+            "id": "1377377482902343892",
+            "name": "Knowledge Seekers",
+            "color": "#FFFFFF",
+            "position": 17
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/231881969250598913/591ea42f9528877deac6b09745316c53.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "1543129305046065222",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1543129305046065222/chaboud2014.pdf?ex=6b0f02e8&is=6b0db168&hm=59b066f0e68648046e0990275344a8cb774f9aec541df1685fe4c06a0c9d0329&",
+          "fileName": "chaboud2014.pdf",
+          "fileSizeBytes": 986747
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [
+        {
+          "emoji": {
+            "id": "",
+            "name": "❤️",
+            "code": "heart",
+            "isAnimated": false,
+            "imageUrl": "https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/2764.svg"
+          },
+          "count": 1,
+          "users": [
+            {
+              "id": "478335820710019073",
+              "name": "dotblink",
+              "discriminator": "0000",
+              "nickname": "dotblink",
+              "color": null,
+              "isBot": false,
+              "avatarUrl": "https://cdn.discordapp.com/avatars/478335820710019073/ddb71924eb827e7fa50b5f0c0f5b3960.png?size=512"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "inlineEmojis": []
+    },
+    {
+      "id": "1543129438819192932",
+      "type": "Default",
+      "timestamp": "2026-08-29T06:25:28.173+01:00",
+      "timestampEdited": "2026-08-29T06:27:42.274+01:00",
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "A peer reviewed submission which shows the noise in currency market price discovery (a key reason why we avoid trading FX).",
+      "author": {
+        "id": "231881969250598913",
+        "name": "sentienttradingsociety",
+        "discriminator": "0000",
+        "nickname": "SentientRon",
+        "color": "#0088FF",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "1393297380824322048",
+            "name": "SentientRon",
+            "color": "#0088FF",
+            "position": 26
+          },
+          {
+            "id": "1376595477113606156",
+            "name": "Sentient Owners",
+            "color": "#E91E63",
+            "position": 25
+          },
+          {
+            "id": "1377377482902343892",
+            "name": "Knowledge Seekers",
+            "color": "#FFFFFF",
+            "position": 17
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/231881969250598913/591ea42f9528877deac6b09745316c53.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "1543129438319943820",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1543129438319943820/king2013.pdf?ex=6b0f0308&is=6b0db188&hm=1689a890c2d51d4a4f8e81c8575533018ff5cfe56a89bdc9f50c5c5f6f973b9b&",
+          "fileName": "king2013.pdf",
+          "fileSizeBytes": 523938
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [
+        {
+          "emoji": {
+            "id": "",
+            "name": "❤️",
+            "code": "heart",
+            "isAnimated": false,
+            "imageUrl": "https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/2764.svg"
+          },
+          "count": 1,
+          "users": [
+            {
+              "id": "478335820710019073",
+              "name": "dotblink",
+              "discriminator": "0000",
+              "nickname": "dotblink",
+              "color": null,
+              "isBot": false,
+              "avatarUrl": "https://cdn.discordapp.com/avatars/478335820710019073/ddb71924eb827e7fa50b5f0c0f5b3960.png?size=512"
+            }
+          ]
+        }
+      ],
+      "mentions": [],
+      "inlineEmojis": []
+    },
+    {
+      "id": "1577005613903384778",
+      "type": "Default",
+      "timestamp": "2026-11-30T16:57:17.702+00:00",
+      "timestampEdited": null,
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "Provides a statistical framework (White’s Reality Check - a classic) for testing whether the best rule selected after searching over many models actually beats a benchmark or merely reflects data-snooping luck. If you automate your backtesting, looking into this material and asking LLMs about it is essential to reduce illusory final outputs (the benefit you yield depends on how you test your ideas).",
+      "author": {
+        "id": "231881969250598913",
+        "name": "sentienttradingsociety",
+        "discriminator": "0000",
+        "nickname": "SentientRon",
+        "color": "#0088FF",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "1393297380824322048",
+            "name": "SentientRon",
+            "color": "#0088FF",
+            "position": 26
+          },
+          {
+            "id": "1376595477113606156",
+            "name": "Sentient Owners",
+            "color": "#E91E63",
+            "position": 25
+          },
+          {
+            "id": "1377377482902343892",
+            "name": "Knowledge Seekers",
+            "color": "#FFFFFF",
+            "position": 17
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/231881969250598913/591ea42f9528877deac6b09745316c53.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "1577005613534416946",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1577005613534416946/white2000.pdf?ex=6b0efc6d&is=6b0daaed&hm=d70f4ca7add7d53ea6e9a653300b38235e0e6570532089e387ff1d598b414652&",
+          "fileName": "white2000.pdf",
+          "fileSizeBytes": 286129
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [],
+      "mentions": [],
+      "inlineEmojis": []
+    }
+  ],
+  "messageCount": 22
+}
