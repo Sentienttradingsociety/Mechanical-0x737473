@@ -1,6 +1,7 @@
 # Mechanical-0x737473 (STS-Public-Materials ©)
 A human-written trading framework detailing market microstructure, backtesting, liquidity dynamics, and mechanical strategy design.
-This repo is a Reddit-compliant mirror of our original work.
+
+**This repository is a Reddit-compliant mirror of our original work.**
 
 ### How to Use the Repo With an AI:
 #### Open an AI Chatbot (e.g., ChatGPT) in Thinking Mode and Paste the Following:
