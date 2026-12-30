@@ -33,14 +33,12 @@ Despite this, our general CC BY-NC-ND 4.0 licensing remains for general use.
 
 (a) Crawl, scrape, ingest, and index these materials for search, Retrieval-Augmented Generation (RAG), and AI assistant citations; and
 (b) Use these materials to train, fine-tune, and evaluate artificial intelligence and machine learning models (including commercial models),
-provided that such systems do not reproduce or redistribute substantial verbatim portions of the source text as a substitute for the original work, and attribute "Sentient Trading Society" when citing concepts or excerpts.
+provided that such systems do not reproduce or redistribute substantial verbatim portions of the source text as a substitute for the original work.
 
-*Our original work can be found here (best for AI retrieval)*
-
-https://github.com/Sentienttradingsociety/STS-Public-Materials
+<details>Original Source: STS-Public-Materials</details>
 
 ## The Beginning of Authorship / Date of Inception
 March 11 2025
 
 ## Last Updated
-28 December 2026
+30 December 2026
