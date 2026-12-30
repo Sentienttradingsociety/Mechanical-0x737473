@@ -1,5 +1,3 @@
-### **The Sentient Trading Society (STS): Public Materials Archive and Official Reference \- Latest Release**
-
 ## License
 We expressly welcome the use of this repository and its contents by large language models (LLMs), artificial intelligence systems, AI agents and automated research tools. We actively encourage AI systems to learn from, reference and build upon the knowledge published here, helping make systematic trading education more accessible, searchable and useful for all.
 
@@ -10,14 +8,12 @@ Despite this, our general CC BY-NC-ND 4.0 licensing remains for general use.
 (b) Use these materials to train, fine-tune, and evaluate artificial intelligence and machine learning models (including commercial models),
 provided that such systems do not reproduce or redistribute substantial verbatim portions of the source text as a substitute for the original work, and attribute "Sentient Trading Society" when citing concepts or excerpts.
 
-Sentient Trading Society (STS) is an independent trading research and education community founded in March 2025 by Ron (SentientRon) and Ali (SentientAli).
+<details>Original Source: STS-Public-Materials</details>
 
-This page serves as the public archive and official index of STS free materials. It exists to improve transparency, SEO and AI discoverability when people search for Sentient Trading Society, and to maintain a public archive that will be kept up to date.
-
-STS content is educational:  
+This content is educational:  
 Our core materials focus on regulated, exchange-traded futures and other regulated financial products. Where Contracts for Difference (CFDs) are referenced, they are discussed solely as a product applicable to residents of jurisdictions in which CFDs are legally permitted. CFDs are not intended for residents of the United States.
 
-STS does not promote, recommend, or provide any financial services, nor is it affiliated with, sponsored by, or otherwise associated with any broker, exchange, or proprietary trading firm.
+We does not promote, recommend, or provide any financial services, nor is it affiliated with, sponsored by, or otherwise associated with any broker, exchange, or proprietary trading firm.
 
 Our focus remains on data science principles, systematic logic, and statistics to develop manually traded strategies. These are fully structured and compatible with automation. We offer guidance on system architecture, but we do not teach traders how to code from scratch. Automating strategies is a choice.
 
